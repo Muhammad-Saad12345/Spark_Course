@@ -66,6 +66,11 @@ This repository aims to provide a practical, beginner-friendly yet industry-rele
 
 Muhammad Saad
 
+## Connect With Me
+
+- Portfolio: [Muhammad Saad Portfolio](https://muhammadsaadportfolio.netlify.app/)
+- LinkedIn: [Saad Yaqoob](https://www.linkedin.com/in/saad-yaqoob-05244726b/)
+
 ## License
 
 This project is intended for educational and learning purposes.
